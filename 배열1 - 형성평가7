@@ -1,0 +1,16 @@
+import java.util.Scanner;
+
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int max = Integer.MIN_VALUE, min = Integer.MAX_VALUE;
+        int x = sc.nextInt();
+        while (x != 999) {
+            if (x > max) max = x;
+            if (x < min) min = x;
+            x = sc.nextInt();
+        }
+        System.out.println("max : " + max);
+        System.out.println("min : " + min);
+    }
+}
