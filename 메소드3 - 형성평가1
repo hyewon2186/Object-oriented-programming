@@ -1,0 +1,19 @@
+import java.util.Scanner;
+
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        java.util.ArrayList<Integer> list = new java.util.ArrayList<>();
+        while (n >= 1) {
+            list.add(n);
+            n /= 2;
+        }
+        StringBuilder sb = new StringBuilder();
+        for (int i = list.size() - 1; i >= 0; i--) {
+            sb.append(list.get(i));
+            if (i > 0) sb.append(" ");
+        }
+        System.out.println(sb);
+    }
+}
