@@ -1,0 +1,16 @@
+import java.util.Scanner;
+
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int a = sc.nextInt(), b = sc.nextInt(), c = sc.nextInt();
+        int n = a * b * c;
+        int p = 1;
+        while (n > 0) {
+            int d = n % 10;
+            if (d != 0) p *= d;
+            n /= 10;
+        }
+        System.out.println(p);
+    }
+}
