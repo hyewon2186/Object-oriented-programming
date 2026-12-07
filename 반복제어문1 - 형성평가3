@@ -1,0 +1,16 @@
+import java.util.Scanner;
+
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int cnt = 0, sum = 0;
+        int n = sc.nextInt();
+        while (n >= 0 && n <= 100) {
+            sum += n;
+            cnt++;
+            n = sc.nextInt();
+        }
+        System.out.println("sum : " + sum);
+        System.out.printf("avg : %.1f\n", (double) sum / cnt);
+    }
+}
