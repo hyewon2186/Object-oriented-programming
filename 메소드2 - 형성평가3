@@ -1,0 +1,18 @@
+import java.util.Scanner;
+
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        long n = sc.nextLong();
+        StringBuilder sb = new StringBuilder();
+        long lim = (long) Math.sqrt(n);
+        while ((lim + 1) * (lim + 1) <= n) lim++;
+        while (lim * lim > n) lim--;
+        for (long d = 1; d <= lim; d++) {
+            if (n % d == 0) {
+                sb.append(d).append(" ");
+            }
+        }
+        System.out.println(sb.toString().trim());
+    }
+}
