@@ -1,0 +1,14 @@
+import java.util.Scanner;
+
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int a = sc.nextInt();
+        int b = sc.nextInt();
+        int lo = Math.min(a, b), hi = Math.max(a, b);
+        for (int i = lo; i <= hi; i++) {
+            System.out.print(i + " ");
+        }
+        System.out.println();
+    }
+}
