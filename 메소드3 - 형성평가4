@@ -1,0 +1,19 @@
+import java.util.Scanner;
+
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        int f = 1, s = 2;
+        if (n == 1) {
+            System.out.println(1);
+            return;
+        }
+        for (int i = 3; i <= n; i++) {
+            int t = f * s % 100;
+            f = s;
+            s = t;
+        }
+        System.out.println(s);
+    }
+}
