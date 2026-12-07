@@ -1,0 +1,31 @@
+import java.util.Scanner;
+
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int[][] s = new int[3][3];
+        for (int i = 0; i < 3; i++)
+            for (int j = 0; j < 3; j++)
+                s[i][j] = sc.nextInt();
+        printStudents(s);
+        printSubjects(s);
+    }
+
+    static void printStudents(int[][] s) {
+        for (int i = 0; i < 3; i++) {
+            int t = s[i][0] + s[i][1] + s[i][2];
+            System.out.println(s[i][0] + " " + s[i][1] + " " + s[i][2] + " " + t);
+        }
+    }
+
+    static void printSubjects(int[][] s) {
+        int total = 0;
+        StringBuilder sb = new StringBuilder();
+        for (int j = 0; j < 3; j++) {
+            int t = s[0][j] + s[1][j] + s[2][j];
+            total += t;
+            sb.append(t).append(" ");
+        }
+        System.out.println(sb.toString() + total);
+    }
+}
