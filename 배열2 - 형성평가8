@@ -1,0 +1,19 @@
+import java.util.Scanner;
+
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int[][] a = new int[4][2];
+        int total = 0;
+        for (int i = 0; i < 4; i++)
+            for (int j = 0; j < 2; j++) {
+                a[i][j] = sc.nextInt();
+                total += a[i][j];
+            }
+        StringBuilder sb = new StringBuilder();
+        for (int i = 0; i < 4; i++) sb.append((a[i][0] + a[i][1]) / 2).append(" ");
+        System.out.println(sb.toString().trim());
+        System.out.println((a[0][0] + a[1][0] + a[2][0] + a[3][0]) / 4 + " " + (a[0][1] + a[1][1] + a[2][1] + a[3][1]) / 4);
+        System.out.println(total / 8);
+    }
+}
