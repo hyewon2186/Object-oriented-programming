@@ -1,0 +1,20 @@
+import java.util.Scanner;
+
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int a = sc.nextInt();
+        int b = sc.nextInt();
+        int lo = Math.min(a, b), hi = Math.max(a, b);
+        int sum = 0, cnt = 0;
+        for (int i = lo; i <= hi; i++) {
+            if (i % 3 == 0 || i % 5 == 0) {
+                sum += i;
+                cnt++;
+            }
+        }
+        double avg = cnt == 0 ? 0.0 : (double) sum / cnt;
+        System.out.println("sum : " + sum);
+        System.out.printf("avg : %.1f\n", avg);
+    }
+}
