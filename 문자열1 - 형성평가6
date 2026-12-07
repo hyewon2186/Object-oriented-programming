@@ -1,0 +1,18 @@
+import java.util.Scanner;
+
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        String s = sc.next();
+        while (s.length() > 1) {
+            long p = sc.nextLong();
+            if (p >= s.length()) {
+                s = s.substring(0, s.length() - 1);
+            } else {
+                int q = (int) p;
+                s = s.substring(0, q - 1) + s.substring(q);
+            }
+            System.out.println(s);
+        }
+    }
+}
