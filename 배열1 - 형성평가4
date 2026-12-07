@@ -1,0 +1,20 @@
+import java.util.Scanner;
+
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int[] a = new int[100];
+        int cnt = 0;
+        int x = sc.nextInt();
+        while (x != -1) {
+            a[cnt++] = x;
+            if (cnt == 100) break;
+            x = sc.nextInt();
+        }
+        int start = Math.max(0, cnt - 3);
+        for (int i = start; i < cnt; i++) {
+            System.out.print(a[i] + (i < cnt - 1 ? " " : ""));
+        }
+        System.out.println();
+    }
+}
