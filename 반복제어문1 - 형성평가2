@@ -1,0 +1,19 @@
+import java.util.Scanner;
+
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int odd = 0, even = 0;
+        int n = sc.nextInt();
+        while (n != 0) {
+            if (n % 2 == 1) {
+                odd++;
+            } else {
+                even++;
+            }
+            n = sc.nextInt();
+        }
+        System.out.println("odd : " + odd);
+        System.out.println("even : " + even);
+    }
+}
