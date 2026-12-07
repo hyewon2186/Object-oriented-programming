@@ -1,0 +1,20 @@
+import java.util.Scanner;
+
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int[] a = new int[100];
+        int cnt = 0;
+        int x = sc.nextInt();
+        while (x != 0) {
+            a[cnt++] = x;
+            x = sc.nextInt();
+        }
+        System.out.println(cnt);
+        for (int i = 0; i < cnt; i++) {
+            int v = a[i] % 2 == 1 ? a[i] * 2 : a[i] / 2;
+            System.out.print(v + (i < cnt - 1 ? " " : ""));
+        }
+        if (cnt > 0) System.out.println();
+    }
+}
